@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Zurdo Games</title>
-<meta name="description" content="Zurdo Games is an indie game studio making puzzle games for phones.">
-<meta property="og:title" content="Zurdo Games"><meta property="og:description" content="Indie game studio making puzzle games for phones."><meta property="og:type" content="website">
+<title>Zurdo Games | Mobile Driving Simulators &amp; Puzzle Games</title>
+<meta name="description" content="Discover Kolli Hills Driving Sim 2, Raydoku, Paws in Place and Nonogram Town from Zurdo Games, an indie studio making driving simulators and puzzles for phones.">
+<meta property="og:title" content="Zurdo Games"><meta property="og:description" content="Drive the hairpin bends of the Kolli Hills or solve a puzzle on your phone. Explore four games from Zurdo Games."><meta property="og:type" content="website">
 <meta property="og:image" content="https://zurdogames.github.io/assets/og-image.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0b0c"><meta name="color-scheme" content="dark">
 <link rel="icon" href="assets/favicon-48.png" sizes="48x48" type="image/png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -38,7 +38,7 @@ nav.site ul a:hover::after{right:0}
 .hero .wrap{position:relative;z-index:1;width:100%;display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:24px}
 .reel{position:relative;aspect-ratio:16/9;-webkit-mask:radial-gradient(closest-side,#000 70%,transparent);mask:radial-gradient(closest-side,#000 70%,transparent)}
 .reel video,.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.35)}
-.hero h1{font-weight:800;font-style:italic;font-size:clamp(42px,7.2vw,92px);line-height:.92;margin:14px 0 18px;letter-spacing:-.005em}
+.hero h1{font-weight:800;font-style:italic;font-size:clamp(38px,6.6vw,84px);line-height:.92;margin:14px 0 18px;letter-spacing:-.005em}
 .hero h1 span{color:var(--y)}
 .hero p{max-width:540px;color:#d4d4d8;font-size:clamp(17px,2vw,19px);margin:0 0 30px}
 .btns{display:flex;gap:22px;flex-wrap:wrap;padding-left:8px}
@@ -50,6 +50,13 @@ section{padding:96px 0}
 .head h2{font-weight:800;font-style:italic;font-size:clamp(40px,6vw,72px);line-height:.95;margin:10px 0 0}
 .head p{color:var(--ink-2);margin:0;max-width:380px}
 /* games */
+#khds2{scroll-margin-top:84px}
+.art.hills{background:#222d28}
+.art.hills::before{display:none}
+.art.hills img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 56%}
+.art.hills .num{color:rgba(255,255,255,.48);text-shadow:0 1px 10px rgba(0,0,0,.18)}
+#khds2 h3{font-size:clamp(38px,4.65vw,58px);text-wrap:balance}
+#khds2 .id{font:600 15px/1 "Barlow Condensed",sans-serif;letter-spacing:.14em;color:var(--ink-2);margin-left:16px}
 .game{display:grid;grid-template-columns:1.35fr 1fr;background:var(--panel);margin-bottom:28px;position:relative;overflow:hidden;clip-path:polygon(0 0,100% 0,100% calc(100% - 28px),calc(100% - 28px) 100%,0 100%)}
 .game:nth-child(even){grid-template-columns:1fr 1.35fr}
 .game:nth-child(even) .art{order:2}
@@ -62,7 +69,7 @@ section{padding:96px 0}
 .art.town{background:radial-gradient(80% 90% at 50% 20%,#14473a,#04130f)}
 .num{position:absolute;left:18px;top:10px;font:800 italic 84px/1 "Barlow Condensed",sans-serif;color:rgba(255,255,255,.08);z-index:1}
 .info{padding:40px 36px;display:flex;flex-direction:column;justify-content:center;gap:14px}
-.status{align-self:flex-start;font:700 14px/1 "Barlow Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--y-ink);background:var(--y);padding:7px 14px 6px;transform:skewX(-14deg)}
+.status{display:inline-block;align-self:flex-start;font:700 14px/1 "Barlow Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--y-ink);background:var(--y);padding:7px 14px 6px;transform:skewX(-14deg)}
 .status span{display:inline-block;transform:skewX(14deg)}
 .info h3{font-weight:800;font-style:italic;font-size:clamp(40px,5vw,60px);line-height:.95;margin:0}
 .info p{color:var(--ink-2);margin:0}
@@ -93,6 +100,7 @@ footer nav a{color:var(--ink-2);text-decoration:none}footer nav a:hover{color:va
   .game,.game:nth-child(even){grid-template-columns:1fr}
   .game:nth-child(even) .art{order:0}
   .art{min-height:230px}
+  .art.hills{min-height:0;aspect-ratio:1.65}
   .info{padding:26px 22px 36px}
   .pillars{grid-template-columns:1fr}
   section{padding:72px 0}
@@ -124,8 +132,8 @@ footer nav a{color:var(--ink-2);text-decoration:none}footer nav a:hover{color:va
   </div>
   <div class="copy">
     <span class="label">Indie game studio</span>
-    <h1>Puzzle games<br>with <span>bite</span>.</h1>
-    <p>We build logic puzzle games for phones: beams of light, pets that need a home, a town that glows one solve at a time.</p>
+    <h1>Puzzle grids.<br><span>Hairpin bends</span>.</h1>
+    <p>We make driving simulators and logic puzzles for phones. Guide a beam of light through mirrors or steer a bus up the winding roads of Tamil Nadu.</p>
     <div class="btns"><a class="btn" href="#games">Our games</a><a class="btn ghost" href="#contact">Contact</a></div>
   </div>
   </div>
@@ -136,11 +144,25 @@ footer nav a{color:var(--ink-2);text-decoration:none}footer nav a:hover{color:va
 <section id="games"><div class="wrap">
   <div class="head">
     <div><span class="label">Lineup</span><h2>Our games</h2></div>
-    <p>Three titles in development, all launching on Google Play.</p>
+    <p>Four games in development for Google Play.</p>
   </div>
 
+  <article class="game" id="khds2">
+    <div class="art hills">
+      <span class="num" aria-hidden="true">01</span>
+      <img src="assets/kolli-hills-2.webp" width="1254" height="1254" loading="lazy" alt="A yellow and white bus rounding a bend in the Kolli Hills at sunset">
+    </div>
+    <div class="info">
+      <div><span class="status"><span>Coming soon</span></span><span class="id">KHDS2</span></div>
+      <h3>Kolli Hills Driving Sim 2</h3>
+      <p>Drive a bus from Namakkal to Semmedu, haul cargo up the Kolli Hills or explore Tamil Nadu’s back roads in Free Roam.</p>
+      <div class="meta"><span>Genre <b>Driving simulator</b></span><span>Platform <b>Google Play</b></span></div>
+      <div class="links"><a href="mailto:zurdogamesstudio@gmail.com?subject=KHDS2%20support">Support</a><a href="kolli-hills-2/privacy/">Privacy</a></div>
+    </div>
+  </article>
+
   <article class="game">
-    <div class="art ray" aria-hidden="true"><span class="num">01</span>
+    <div class="art ray" aria-hidden="true"><span class="num">02</span>
       <svg viewBox="0 0 200 120"><defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
         <g filter="url(#glow)"><path d="M14 96 L74 36 L134 96 L186 44" fill="none" stroke="#fdb913" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
         <circle cx="14" cy="96" r="7" fill="#fdb913"/><circle cx="186" cy="44" r="11" fill="none" stroke="#fff" stroke-width="3"/><circle cx="186" cy="44" r="4.5" fill="#fdb913"/></g>
@@ -157,7 +179,7 @@ footer nav a{color:var(--ink-2);text-decoration:none}footer nav a:hover{color:va
   </article>
 
   <article class="game">
-    <div class="art paw" aria-hidden="true"><span class="num">02</span>
+    <div class="art paw" aria-hidden="true"><span class="num">03</span>
       <svg viewBox="0 0 200 120"><g fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2"><rect x="20" y="10" width="160" height="100" rx="6"/><path d="M73 10v100M127 10v100M20 60h160"/></g>
         <g fill="#fdb913" filter="url(#glow)"><ellipse cx="100" cy="74" rx="24" ry="19"/><ellipse cx="70" cy="49" rx="9.5" ry="12"/><ellipse cx="89" cy="36" rx="9.5" ry="12"/><ellipse cx="111" cy="36" rx="9.5" ry="12"/><ellipse cx="130" cy="49" rx="9.5" ry="12"/></g>
       </svg>
@@ -172,7 +194,7 @@ footer nav a{color:var(--ink-2);text-decoration:none}footer nav a:hover{color:va
   </article>
 
   <article class="game">
-    <div class="art town" aria-hidden="true"><span class="num">03</span>
+    <div class="art town" aria-hidden="true"><span class="num">04</span>
       <svg viewBox="0 0 200 120" shape-rendering="crispEdges">
         <g fill="#1e2a26"><rect x="40" y="58" width="36" height="44"/><rect x="104" y="44" width="40" height="58"/><rect x="82" y="72" width="18" height="30"/></g>
         <g fill="#2a3a34"><path d="M34 60 L58 36 L82 60Z"/><path d="M98 46 L124 20 L150 46Z"/></g>
@@ -193,13 +215,13 @@ footer nav a{color:var(--ink-2);text-decoration:none}footer nav a:hover{color:va
 
 <section id="studio" class="studio"><div class="wrap">
   <div class="head">
-    <div><span class="label">The studio</span><h2>Built different</h2></div>
-    <p>Zurdo Games is a small indie studio. Every game starts from the same three rules.</p>
+    <div><span class="label">The studio</span><h2>What we make</h2></div>
+    <p>Zurdo Games is a small independent studio. We build mobile driving simulators and puzzle games, with a soft spot for the roads of Tamil Nadu.</p>
   </div>
   <div class="pillars">
-    <div class="pillar"><div class="n">01</div><h3>Logic first</h3><p>Clean puzzle rules you can learn in seconds, with depth that keeps unfolding.</p></div>
-    <div class="pillar"><div class="n">02</div><h3>Worlds to build</h3><p>Every solve adds something: a home, a town, a little world that grows with you.</p></div>
-    <div class="pillar"><div class="n">03</div><h3>Made for phones</h3><p>Short sessions that fit a coffee break.</p></div>
+    <div class="pillar"><div class="n">01</div><h3>Behind the wheel</h3><p>On a steep climb, the gear you choose before the bend matters as much as the line you take through it.</p></div>
+    <div class="pillar"><div class="n">02</div><h3>Logic puzzles</h3><p>Turn a mirror to guide a beam of light, find a home for a pet or light up a town one puzzle at a time.</p></div>
+    <div class="pillar"><div class="n">03</div><h3>Made for phones</h3><p>Fit a puzzle into a coffee break or settle in for the long drive up the hills.</p></div>
   </div>
 </div></section>
 
